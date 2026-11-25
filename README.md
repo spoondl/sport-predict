@@ -16,7 +16,7 @@ Analyze team statistics to calculate projected scores and determine a likely win
 # Tech Stack
 Languages: Java, Bash.
 Libraries: java.io, java.util, and java.time.
-External Tools: Git, GitHub, IntelliJ IDEA, and terminal (Ubuntu).
+External Tools: Git, GitHub, VS Code, and terminal (Ubuntu).
 Data Storage: CSV files for relevant team history.
 Future Integrations: Sports statistic APIs and JSON parsing tools such as curl and jq.
 
