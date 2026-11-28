@@ -1,7 +1,7 @@
 import java.time.LocalDate;
 
 public class Prediction {
-    private LocalDate date;
+    private final LocalDate date;
     private final Team homeTeam;
     private final Team awayTeam;
     private final int homeScore;
@@ -9,6 +9,7 @@ public class Prediction {
     private final double homeWinProbability;
 
     public Prediction(Team homeTeam, Team awayTeam, int homeScore, int awayScore, double homeWinProbability) {
+        this.date = LocalDate.now();
         this.homeTeam = homeTeam;
         this.awayTeam = awayTeam;
         this.homeScore = homeScore;
@@ -37,7 +38,7 @@ public class Prediction {
             return "Tie";
         }
     }
-    public double getHomeWinProbability() {
+    public int getHomeWinProbability() {
         double chance = homeScore > awayScore ? homeWinProbability : 1 - homeWinProbability;
         return (int) Math.round(chance * 100);
     }
