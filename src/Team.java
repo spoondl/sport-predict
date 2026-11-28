@@ -30,11 +30,11 @@ public class Team {
     }
 
     public double pointsForPerGame() {
-        return (double) pointsFor / getGamesPlayed();
+        return getGamesPlayed() == 0 ? 0 : (double) pointsFor / getGamesPlayed();
     }
 
     public double pointsAgainstPerGame() {
-        return (double) pointsAgainst / getGamesPlayed();
+        return getGamesPlayed() == 0 ? 0 : (double) pointsAgainst / getGamesPlayed();
     }
 
     public double avgPointDifferential() {
