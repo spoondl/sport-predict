@@ -7,16 +7,14 @@ public class Prediction {
     private final int homeScore;
     private final int awayScore;
     private final double homeWinProbability;
-    private final double awayWinProbability;
 
-    public Prediction(LocalDate date, Team homeTeam, Team awayTeam, int homeScore, int awayScore) {
+    public Prediction(LocalDate date, Team homeTeam, Team awayTeam, int homeScore, int awayScore, double homeWinProbability) {
         this.date = date;
         this.homeTeam = homeTeam;
         this.awayTeam = awayTeam;
         this.homeScore = homeScore;
         this.awayScore = awayScore;
-        this.homeWinProbability = 0.5; // Placeholder value - replace with actual calculation
-        this.awayWinProbability = 0.5; // Placeholder value - replace with actual calculation
+        this.homeWinProbability = homeWinProbability;
     }
 
     public LocalDate getDate() {
@@ -44,7 +42,7 @@ public class Prediction {
         }
     }
     public double getHomeWinProbability() {
-        double chance = homeScore > awayScore ? homeWinProbability : 1 - homeWinProbability; // Simplified logic for demonstration
+        double chance = homeScore > awayScore ? homeWinProbability : 1 - homeWinProbability;
         return (int) Math.round(chance * 100);
     }
     public String toCSV() {

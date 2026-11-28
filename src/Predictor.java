@@ -1,11 +1,20 @@
+import java.util.List;
 public class Predictor {
-    public static Prediction predictGame(Game game, Team team1, Team team2) {
-        double team1AvgDiff = team1.avgPointDifferential();
-        double team2AvgDiff = team2.avgPointDifferential();
+    public static Prediction predict(Team home, Team away, List<Team> allTeams) {
+        double leagueAverage = leagueAveragePoints(home.getLeague(), allTeams);
 
-        int predictedScore1 = (int) Math.round((team1AvgDiff + team2AvgDiff) / 2 + 20); // Adding a base score for realism
-        int predictedScore2 = (int) Math.round((team2AvgDiff + team1AvgDiff) / 2 + 20);
+        double homeOffense = home.pointsForPerGame() / leagueAverage;
+        double homeDefense = home.pointsAgainstPerGame() / leagueAverage;
+        double awayOffense = away.pointsForPerGame() / leagueAverage;
+        double awayDefense = away.pointsAgainstPerGame() / leagueAverage;
 
-        return new Prediction(game.getDate(), team1, team2, predictedScore1, predictedScore2);
-    }
+        double homeAdvantage = 1.1;
+        double projectedHomeScore = homeOffense * awayDefense * leagueAverage * homeAdvantage;
+        double projectedAwayScore = awayOffense * homeDefense * leagueAverage;
+
+        int homeScore = (int) Math.round(projectedHomeScore);
+        int awayScore = (int) Math.round(projectedAwayScore);
+
+        return null;
+        }
 }
