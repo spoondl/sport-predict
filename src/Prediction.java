@@ -8,8 +8,7 @@ public class Prediction {
     private final int awayScore;
     private final double homeWinProbability;
 
-    public Prediction(LocalDate date, Team homeTeam, Team awayTeam, int homeScore, int awayScore, double homeWinProbability) {
-        this.date = date;
+    public Prediction(Team homeTeam, Team awayTeam, int homeScore, int awayScore, double homeWinProbability) {
         this.homeTeam = homeTeam;
         this.awayTeam = awayTeam;
         this.homeScore = homeScore;
@@ -17,9 +16,6 @@ public class Prediction {
         this.homeWinProbability = homeWinProbability;
     }
 
-    public LocalDate getDate() {
-        return date;
-    }
     public Team getHomeTeam() {
         return homeTeam;
     }
