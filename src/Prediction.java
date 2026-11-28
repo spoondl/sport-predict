@@ -2,48 +2,57 @@ import java.time.LocalDate;
 
 public class Prediction {
     private LocalDate date;
-    private final Team team1;
-    private final Team team2;
-    private final int score1;
-    private final int score2;
+    private final Team homeTeam;
+    private final Team awayTeam;
+    private final int homeScore;
+    private final int awayScore;
+    private final double homeWinProbability;
+    private final double awayWinProbability;
 
-    public Prediction(LocalDate date, Team team1, Team team2, int score1, int score2) {
+    public Prediction(LocalDate date, Team homeTeam, Team awayTeam, int homeScore, int awayScore) {
         this.date = date;
-        this.team1 = team1;
-        this.team2 = team2;
-        this.score1 = score1;
-        this.score2 = score2;
+        this.homeTeam = homeTeam;
+        this.awayTeam = awayTeam;
+        this.homeScore = homeScore;
+        this.awayScore = awayScore;
+        this.homeWinProbability = 0.5; // Placeholder value - replace with actual calculation
+        this.awayWinProbability = 0.5; // Placeholder value - replace with actual calculation
     }
 
     public LocalDate getDate() {
         return date;
     }
-    public Team getTeam1() {
-        return team1;
+    public Team getHomeTeam() {
+        return homeTeam;
     }
-    public Team getTeam2() {
-        return team2;
+    public Team getAwayTeam() {
+        return awayTeam;
     }
-    public int getScore1() {
-        return score1;
+    public int getHomeScore() {
+        return homeScore;
     }
-    public int getScore2() {
-        return score2;
+    public int getAwayScore() {
+        return awayScore;
     }
     public String getWinner() {
-        if (score1 > score2) {
-            return team1.getName();
-        } else if (score2 > score1) {
-            return team2.getName();
+        if (homeScore > awayScore) {
+            return homeTeam.getName();
+        } else if (awayScore > homeScore) {
+            return awayTeam.getName();
         } else {
             return "Tie";
         }
     }
+    public double getHomeWinProbability() {
+        double chance = homeScore > awayScore ? homeWinProbability : 1 - homeWinProbability; // Simplified logic for demonstration
+        return (int) Math.round(chance * 100);
+    }
     public String toCSV() {
-        return date + "," + team1.getName() + "," + team2.getName() + "," + score1 + "," + score2 + "," + getWinner();
+        return date + "," + homeTeam.getName() + "," + awayTeam.getName() + "," + homeScore + "," + awayScore + "," + getWinner() + "," + getHomeWinProbability() + "% chance";
     }
     @Override
     public String toString() {
-        return team1.getName() + " (" + score1 + ") vs " + team2.getName() + " (" + score2 + ") - Predicted Winner: " + getWinner();
+            return awayTeam.getName() + " (away): " + awayScore + "\n" + homeTeam.getName() + " (home): " + homeScore + "\n\n"
+                + "Predicted Winner: " + getWinner() + " (" + getHomeWinProbability() + "% chance)";
     }
 }
