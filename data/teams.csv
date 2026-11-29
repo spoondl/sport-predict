@@ -1,7 +1,63 @@
 league,team,wins,losses,ties,pointsFor,pointsAgainst
-NFL,Philadelphia Eagles,8,3,0,290,210
-NFL,Dallas Cowboys,2,9,0,240,265
-NFL,Kansas City Chiefs,7,4,0,265,220
-NFL,Buffalo Bills,8,3,0,300,230
-NBA,Boston Celtics,12,6,0,2070,1980
-NBA,Los Angeles Lakers,10,8,0,2050,2040
+NFL,Buffalo Bills,10,1,0,326,218
+NFL,Denver Broncos,8,3,0,241,237
+NFL,Kansas City Chiefs,8,3,0,281,176
+NFL,Jacksonville Jaguars,7,3,0,287,167
+NFL,Cincinnati Bengals,7,3,0,298,215
+NFL,Pittsburgh Steelers,7,4,0,241,206
+NFL,Cleveland Browns,6,4,0,188,220
+NFL,New England Patriots,5,5,0,221,242
+NFL,Houston Texans,4,6,0,259,222
+NFL,Las Vegas Raiders,4,7,0,275,327
+NFL,Baltimore Ravens,4,7,0,242,294
+NFL,New York Jets,3,8,0,221,278
+NFL,Indianapolis Colts,3,8,0,211,297
+NFL,Los Angeles Chargers,1,9,0,168,266
+NFL,Miami Dolphins,1,9,0,157,250
+NFL,Tennessee Titans,1,9,0,197,290
+NFL,San Francisco 49ers,9,1,0,316,206
+NFL,Chicago Bears,9,2,0,301,232
+NFL,Detroit Lions,8,3,0,323,259
+NFL,Minnesota Vikings,7,3,0,186,161
+NFL,Los Angeles Rams,7,4,0,274,200
+NFL,New York Giants,6,3,1,226,214
+NFL,Seattle Seahawks,6,4,0,223,175
+NFL,Green Bay Packers,6,5,0,239,247
+NFL,Carolina Panthers,5,5,0,254,269
+NFL,Washington Commanders,4,5,1,218,243
+NFL,Dallas Cowboys,5,7,0,375,351
+NFL,Philadelphia Eagles,4,7,0,206,275
+NFL,Tampa Bay Buccaneers,3,7,0,223,209
+NFL,Atlanta Falcons,3,7,0,201,258
+NFL,New Orleans Saints,3,7,0,215,257
+NFL,Arizona Cardinals,3,8,0,191,323
+NBA,Milwaukee Bucks,2,18,0,2170,2397
+NBA,Charlotte Hornets,4,14,0,1831,1999
+NBA,Brooklyn Nets,5,14,0,2101,2261
+NBA,Indiana Pacers,6,13,0,2110,2194
+NBA,Washington Wizards,7,13,0,2193,2324
+NBA,Chicago Bulls,6,12,0,2095,2206
+NBA,Toronto Raptors,7,11,0,2020,1998
+NBA,Orlando Magic,8,10,0,1942,2001
+NBA,Cleveland Cavaliers,9,10,0,2230,2223
+NBA,Miami Heat,11,7,0,2143,2127
+NBA,Boston Celtics,12,7,0,2108,1939
+NBA,New York Knicks,12,7,0,2078,1965
+NBA,Atlanta Hawks,12,6,0,2071,2017
+NBA,Detroit Pistons,12,6,0,2031,1921
+NBA,Philadelphia 76ers,16,4,0,2297,2233
+NBA,Utah Jazz,3,17,0,2156,2312
+NBA,Sacramento Kings,2,16,0,1926,2158
+NBA,LA Clippers,4,14,0,1972,2100
+NBA,New Orleans Pelicans,6,14,0,2281,2432
+NBA,Phoenix Suns,9,9,0,2044,2069
+NBA,Oklahoma City Thunder,10,9,0,2147,2097
+NBA,Golden State Warriors,10,9,0,2114,2131
+NBA,Denver Nuggets,11,6,0,1976,1955
+NBA,Dallas Mavericks,12,7,0,2144,2122
+NBA,Portland Trail Blazers,13,6,0,2218,2081
+NBA,Minnesota Timberwolves,14,6,0,2317,2124
+NBA,Houston Rockets,14,5,0,2242,2088
+NBA,Memphis Grizzlies,15,5,0,2395,2212
+NBA,Los Angeles Lakers,15,4,0,2245,2128
+NBA,San Antonio Spurs,16,4,0,2327,2110
