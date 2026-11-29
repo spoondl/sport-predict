@@ -1,22 +1,24 @@
 # sport-predict
-Java-based sport matchup predictor program that analyzes current-season team statistics and previous results to generate projected scores and winners
+Java-based sport matchup predictor program that analyzes current-season team statistics and previous results to generate projected scores and winners for NBA and NFL matchups
 
 # The Problem
 I like following sports (especially football, soccer, and basketball) and predicting game outcomes, but comparing team performances and power rankings across multiple different sources can be both frustrating and annoying. I want a more organized and efficient way to evaluate upcoming matchups and use available data to make score predictions for any game between two NCAA, NBA, or NFL teams. This can also be used for making more informed predictions for gambling purposes.
 
 # How it Works
+![System diagram](docs/system-diagram.png)
 The program allows users to select any two teams and generates a projected score and winner based on their current-season form.
 
-The MVP will:
-Maintain a database of teams and their current-season stats, including wins/losses, points scored/allowed, and average point differential.
-Allow users to select two teams.
-Store previous game results and scores in CSV files.
-Analyze team statistics to calculate projected scores and determine a likely winner.
+1. `scripts/update.sh` downloads the current NFL and NBA standings from ESPN's free public API with `curl`, converts the JSON to CSV with `jq`, and saves it to `data/teams.csv`. If download fails, existing file is left unchanged.
+2. `scripts/run.sh` compiles the Java code and runs the menu.
+3. User picks a home team and an away team. `Predictor.java` compares each team's offense and defense to the league average, then adds a home-field edge, and projects a score for each team.
+4. The projected scores are turned into a win chance using the Pythagorean expectation formula, with a different exponent for NFL and NBA.
+5. Every prediction is saved to `data/predictions.csv`. You can also enter real game results, which update both teams' records and are saved to `data/games.csv`.
 
 # Tech Stack
 Languages: Java, Bash.
 Libraries: java.io, java.util, and java.time.
-External Tools: Git, GitHub, VS Code, and terminal (Ubuntu).
+External Tools: Git, GitHub, VS Code, and Git Bash.
+Data Source: ESPN public standings API (no key neccesary)
 Data Storage: CSV files for relevant team history.
 Future Integrations: Sports statistic APIs and JSON parsing tools such as curl and jq.
 
@@ -25,7 +27,11 @@ Future Integrations: Sports statistic APIs and JSON parsing tools such as curl a
 Requirements:
 - Java
 - Git
-- Bash-comparable terminal
+- Bash-like terminal
+- jq (needed to refresh stats/standings)
+  - Windows: `winget install jqlang.jq`
+  - Mac: `brew install jq`
+  - Ubuntu: `sudo apt install jq`
 Clone the repository:
 git clone https://github.com/spoondl/sport-predict.git
 cd sport-predict
@@ -34,35 +40,58 @@ Compile Java application:
 javac -d out src/*.java
 
 Run the application:
-java -cp out Main
+./scripts/run.sh
+
+(OPTIONAL) Get latest updated stats:
+./scripts/update.sh
 
 # Usage
-1. Launch application through terminal
+1. Run './scripts/run.sh'
 2. View available teams + statistics
-3. Select two teams to compare
+3. Select two teams to compare using assigned numbers
 4. Application analyzes statistics
 5. View projected score + winner
 
 ================================
-       Sport-Predict
+Welcome to the Sports Predictor!
 ================================
 
-Select Team 1: Philadelphia Eagles
-Select Team 2: Dallas Cowboys
+1. View teams
+2. Predict a matchup
+3. Add a game result
+4. View a team's game history
+5. Quit
+Choose an option: 2
+
+ ...
+27. Dallas Cowboys           NFL    5- 7-0  PF/G  31.3  PA/G  29.3  Diff  +2.0
+ ...
+29. Tampa Bay Buccaneers     NFL    3- 7-0  PF/G  22.3  PA/G  20.9  Diff  +1.4
+ ...
+Select HOME team: 29
+Select AWAY team: 27
 
 Analyzing matchup...
 
-Philadelphia Eagles: 27
-Dallas Cowboys: 20
+Dallas Cowboys (away): 28
+Tampa Bay Buccaneers (home): 29
 
-Predicted Winner: Philadelphia Eagles
+Predicted Winner: Tampa Bay Buccaneers (53% chance)
 ================================
+```
 # Roadmap
 
-- [ ] Integrate a sports statistics reference API to automatically retrieve statistics and schedules.
-- [ ] Incorporate weekly power rankings into prediction algorithm.
-- [ ] Add prediction accuracy tracking by comparing predictions against IRL results.
-- [ ] Implement H2H analysis using previous matchups between selected teams.
+- [x] Team database with wins, losses, points for/against, and point differential
+- [x] Select two teams and predict a score, winner, and win chance
+- [x] Save game results and predictions to CSV files
+- [x] Pull current NFL and NBA stats automatically from the ESPN API
+- [ ] Incorporate weekly power rankings into the prediction algorithm
+- [ ] Track prediction accuracy by comparing predictions to real results
+- [ ] Head-to-head analysis using previous games between the chosen teams
+- [ ] Support NCAA football and basketball
+
+# Demo
+[Video walkthrough]()
 
 # Author
 Sarosh Poondla
