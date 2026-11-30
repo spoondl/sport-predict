@@ -2,7 +2,7 @@
 Java-based sport matchup predictor program that analyzes current-season team statistics and previous results to generate projected scores and winners for NBA and NFL matchups
 
 # The Problem
-I like following sports (especially football, soccer, and basketball) and predicting game outcomes, but comparing team performances and power rankings across multiple different sources can be both frustrating and annoying. I want a more organized and efficient way to evaluate upcoming matchups and use available data to make score predictions for any game between two NCAA, NBA, or NFL teams. This can also be used for making more informed predictions for gambling purposes.
+I like following sports (especially football and basketball) and predicting game outcomes, but comparing team performances and power rankings across multiple different sources can be both frustrating and annoying. I want a more organized and efficient way to evaluate upcoming matchups and use available data to make score predictions for any game between two NBA or NFL teams. This can also be used for making more informed predictions for gambling purposes.
 
 # How it Works
 ![System diagram](docs/system-diagram.png)
@@ -91,7 +91,7 @@ Predicted Winner: Tampa Bay Buccaneers (53% chance)
 - [ ] Support NCAA football and basketball
 
 # Demo
-[Video walkthrough]()
+[Video walkthrough](https://youtu.be/AJKvwq0DI_E)
 
 # Author
 Sarosh Poondla

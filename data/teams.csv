@@ -1,63 +1,63 @@
 league,team,wins,losses,ties,pointsFor,pointsAgainst
 NFL,Buffalo Bills,10,1,0,326,218
+NFL,Jacksonville Jaguars,8,3,0,324,187
+NFL,Cincinnati Bengals,8,3,0,317,224
 NFL,Denver Broncos,8,3,0,241,237
 NFL,Kansas City Chiefs,8,3,0,281,176
-NFL,Jacksonville Jaguars,7,3,0,287,167
-NFL,Cincinnati Bengals,7,3,0,298,215
 NFL,Pittsburgh Steelers,7,4,0,241,206
 NFL,Cleveland Browns,6,4,0,188,220
-NFL,New England Patriots,5,5,0,221,242
-NFL,Houston Texans,4,6,0,259,222
+NFL,New England Patriots,6,5,0,256,252
+NFL,Houston Texans,5,6,0,285,245
 NFL,Las Vegas Raiders,4,7,0,275,327
-NFL,Baltimore Ravens,4,7,0,242,294
-NFL,New York Jets,3,8,0,221,278
-NFL,Indianapolis Colts,3,8,0,211,297
-NFL,Los Angeles Chargers,1,9,0,168,266
-NFL,Miami Dolphins,1,9,0,157,250
-NFL,Tennessee Titans,1,9,0,197,290
-NFL,San Francisco 49ers,9,1,0,316,206
+NFL,New York Jets,4,8,0,244,290
+NFL,Baltimore Ravens,4,8,0,265,320
+NFL,Indianapolis Colts,3,9,0,241,331
+NFL,Miami Dolphins,1,10,0,169,273
+NFL,Los Angeles Chargers,1,10,0,178,301
+NFL,Tennessee Titans,1,10,0,217,327
+NFL,San Francisco 49ers,10,1,0,336,223
 NFL,Chicago Bears,9,2,0,301,232
 NFL,Detroit Lions,8,3,0,323,259
-NFL,Minnesota Vikings,7,3,0,186,161
+NFL,Minnesota Vikings,8,3,0,214,175
+NFL,New York Giants,7,3,1,260,244
 NFL,Los Angeles Rams,7,4,0,274,200
-NFL,New York Giants,6,3,1,226,214
-NFL,Seattle Seahawks,6,4,0,223,175
 NFL,Green Bay Packers,6,5,0,239,247
+NFL,Seattle Seahawks,6,5,0,240,195
 NFL,Carolina Panthers,5,5,0,254,269
-NFL,Washington Commanders,4,5,1,218,243
+NFL,Washington Commanders,5,5,1,245,260
 NFL,Dallas Cowboys,5,7,0,375,351
 NFL,Philadelphia Eagles,4,7,0,206,275
 NFL,Tampa Bay Buccaneers,3,7,0,223,209
-NFL,Atlanta Falcons,3,7,0,201,258
-NFL,New Orleans Saints,3,7,0,215,257
-NFL,Arizona Cardinals,3,8,0,191,323
-NBA,Milwaukee Bucks,2,18,0,2170,2397
+NFL,Atlanta Falcons,3,8,0,215,286
+NFL,New Orleans Saints,3,8,0,224,276
+NFL,Arizona Cardinals,3,9,0,208,350
+NBA,Milwaukee Bucks,3,18,0,2289,2508
 NBA,Charlotte Hornets,4,14,0,1831,1999
 NBA,Brooklyn Nets,5,14,0,2101,2261
-NBA,Indiana Pacers,6,13,0,2110,2194
+NBA,Indiana Pacers,6,14,0,2217,2302
 NBA,Washington Wizards,7,13,0,2193,2324
-NBA,Chicago Bulls,6,12,0,2095,2206
-NBA,Toronto Raptors,7,11,0,2020,1998
-NBA,Orlando Magic,8,10,0,1942,2001
-NBA,Cleveland Cavaliers,9,10,0,2230,2223
-NBA,Miami Heat,11,7,0,2143,2127
-NBA,Boston Celtics,12,7,0,2108,1939
-NBA,New York Knicks,12,7,0,2078,1965
-NBA,Atlanta Hawks,12,6,0,2071,2017
-NBA,Detroit Pistons,12,6,0,2031,1921
-NBA,Philadelphia 76ers,16,4,0,2297,2233
-NBA,Utah Jazz,3,17,0,2156,2312
+NBA,Chicago Bulls,7,12,0,2203,2313
+NBA,Toronto Raptors,8,11,0,2138,2103
+NBA,Cleveland Cavaliers,9,11,0,2349,2347
+NBA,Orlando Magic,9,10,0,2050,2102
+NBA,Boston Celtics,12,8,0,2213,2065
+NBA,New York Knicks,12,8,0,2186,2097
+NBA,Detroit Pistons,12,7,0,2132,2029
+NBA,Miami Heat,12,7,0,2267,2246
+NBA,Atlanta Hawks,13,6,0,2203,2125
+NBA,Philadelphia 76ers,16,5,0,2390,2364
 NBA,Sacramento Kings,2,16,0,1926,2158
+NBA,Utah Jazz,4,17,0,2268,2417
 NBA,LA Clippers,4,14,0,1972,2100
-NBA,New Orleans Pelicans,6,14,0,2281,2432
-NBA,Phoenix Suns,9,9,0,2044,2069
-NBA,Oklahoma City Thunder,10,9,0,2147,2097
+NBA,New Orleans Pelicans,6,15,0,2390,2544
+NBA,Phoenix Suns,9,10,0,2149,2181
+NBA,Oklahoma City Thunder,10,10,0,2258,2216
 NBA,Golden State Warriors,10,9,0,2114,2131
-NBA,Denver Nuggets,11,6,0,1976,1955
+NBA,Denver Nuggets,11,7,0,2081,2073
 NBA,Dallas Mavericks,12,7,0,2144,2122
-NBA,Portland Trail Blazers,13,6,0,2218,2081
 NBA,Minnesota Timberwolves,14,6,0,2317,2124
-NBA,Houston Rockets,14,5,0,2242,2088
-NBA,Memphis Grizzlies,15,5,0,2395,2212
-NBA,Los Angeles Lakers,15,4,0,2245,2128
-NBA,San Antonio Spurs,16,4,0,2327,2110
+NBA,Portland Trail Blazers,14,6,0,2330,2190
+NBA,Memphis Grizzlies,15,6,0,2490,2315
+NBA,Houston Rockets,15,5,0,2373,2181
+NBA,Los Angeles Lakers,16,4,0,2348,2223
+NBA,San Antonio Spurs,17,4,0,2453,2215
