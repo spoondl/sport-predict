@@ -24,34 +24,53 @@ Future Integrations: Sports statistic APIs and JSON parsing tools such as curl a
 
 # Setup
 
-Requirements:
-- Java
-- Git
-- Bash-like terminal
-- jq (needed to refresh stats/standings)
+### Requirements
+- **Java 17 or newer** (check with `java -version`)
+- **Git**
+- **A bash terminal:** Git Bash on Windows; the built-in terminal on Mac/Linux
+- **jq** (only needed to refresh the stats)
   - Windows: `winget install jqlang.jq`
   - Mac: `brew install jq`
   - Ubuntu: `sudo apt install jq`
-Clone the repository:
+
+### 1. Clone the repository
+```bash
 git clone https://github.com/spoondl/sport-predict.git
 cd sport-predict
+```
 
-Compile Java application:
-javac -d out src/*.java
-
-Run the application:
+### 2. Run the application
+```bash
 ./scripts/run.sh
+```
+This compiles the Java code and starts the program. The repo already includes recent stats, so it works right away.
 
-(OPTIONAL) Get latest updated stats:
+### 3. (Optional) Get the latest stats
+```bash
 ./scripts/update.sh
+```
+
+<br>
 
 # Usage
-1. Run './scripts/run.sh'
-2. View available teams + statistics
-3. Select two teams to compare using assigned numbers
-4. Application analyzes statistics
-5. View projected score + winner
 
+1. Run `./scripts/run.sh`
+2. Choose **1** to view all teams and their stats
+3. Choose **2** to predict a matchup
+4. Enter the number of the **home** team, then the **away** team
+5. Read the projected score, predicted winner, and win chance
+
+### Example
+
+
+```
+$ ./scripts/update.sh
+Updated data/teams.csv with 62 teams.
+```
+
+
+```
+$ ./scripts/run.sh
 ================================
 Welcome to the Sports Predictor!
 ================================
@@ -79,6 +98,8 @@ Tampa Bay Buccaneers (home): 29
 Predicted Winner: Tampa Bay Buccaneers (53% chance)
 ================================
 ```
+
+<br>
 # Roadmap
 
 - [x] Team database with wins, losses, points for/against, and point differential
